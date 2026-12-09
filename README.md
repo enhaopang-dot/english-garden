@@ -4,6 +4,14 @@
 
 **关键词**：英语学习 · 背单词 · 记忆宫殿 · 联想记忆 · 单词卡片 · 单页应用 · 纯前端 · 无后端 · 离线可用 · HTML · 英语词汇 · memory palace · vocabulary builder · flashcards · single page app
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Zero dependency](https://img.shields.io/badge/dependencies-zero-blue)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![单词学习页示意](docs/preview.png)
+
+> 界面示意：使用示例词库数据。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
